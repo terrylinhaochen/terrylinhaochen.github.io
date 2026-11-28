@@ -1,5 +1,5 @@
 {{ define "main" }}
-<article class="post-single">
+<article class="post-single"{{ with .Params.content_language }} lang="{{ . }}"{{ end }}>
   <header class="post-header">
     {{ if or (eq .Section "archived") .Params.archived }}
     <p class="post-description"><a href="{{ "archived/" | relLangURL }}">Archived</a> · Preserved as a historical essay or learning note.</p>

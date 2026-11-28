@@ -3,7 +3,7 @@
 Current essays are listed under Posts. Earlier essays and learning notes are preserved in the archive. Treat them as historical observations, not current recommendations. Use the full index for source material.
 
 ## Entry points
-- Posts — Current essays, including Essence of Creativity. https://chenterry.com/posts/
+- Posts — Current essays in English; Essence of Creativity links to its Chinese original. https://chenterry.com/posts/
 - Full index — Context and canonical URLs for selected archived essays. https://chenterry.com/llms-full.txt
 - Archive — Earlier essays and learning notes, grouped by year and month. https://chenterry.com/archived/
 - About — Terry Chen’s background and contact information. https://chenterry.com/about/

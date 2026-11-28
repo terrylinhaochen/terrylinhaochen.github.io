@@ -5,6 +5,8 @@ The authoritative long index for agents. Current essays and archived historical 
 ## Current posts
 - Essence of Creativity: Future of Creative Work — Observations from building AI content tools about audience feedback, creative research, and original work. https://chenterry.com/posts/essense_of_creativity/
 
+- 创意的本质：关于内容理解与创意生成 — Chinese edition reconstructed from the original presentation and aligned with the later public English revision. https://chenterry.com/posts/essense_of_creativity/zh/
+
 ## Key thesis posts (archived)
 - When to Own Your Harness — Compare dedicated interfaces with general agent harnesses by measuring the complete job, including handoffs and cleanup. https://chenterry.com/posts/when-to-own-your-harness/
 - Why Context is Everything in AI Content Generation — TikTok observations motivate gathering audience and brand context through the interface. https://chenterry.com/posts/personalized_content/

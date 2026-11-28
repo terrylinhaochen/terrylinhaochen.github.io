@@ -11,6 +11,8 @@ keywords: ["AI creativity", "content generation", "creative workflows", "multimo
 draft: false
 ---
 
+English · [中文（原文）](/posts/essense_of_creativity/zh/)
+
 Is it creative to screenshot someone else's video and caption it with other people's comments? This seemingly simple question hits every creator making rent from content: if AI can remix, analyze, and generate at scale, what's left that's genuinely yours?
 
 Through building AI content tools, I've discovered the real opportunity isn't AI replacing creators—it's AI helping creators understand the massive amounts of content data around them to find genuinely fresh angles. Think of it as having a research team that can analyze millions of posts, comments, and engagement patterns in seconds, then surface the insights that lead to truly original work.
