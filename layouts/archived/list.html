@@ -20,15 +20,15 @@
 {{ end }}
 
 <div class="archive-list">
-{{ range $archivedContent.GroupByDate "2006" }}
+{{ range (where $archivedContent "Date.Year" ">" 1).GroupByDate "2006" }}
 <div class="year-group">
   <h2 class="year-header">{{ .Key }}</h2>
-  
+
   <!-- Add month grouping here -->
   {{ range .Pages.GroupByDate "January" }}
   <div class="month-group">
     <h3 class="month-header">{{ .Key }}</h3>
-    
+
     {{ range .Pages }}
     <article class="post-entry">
       <header class="entry-header">
@@ -51,8 +51,21 @@
 {{ end }}
 </div>
 
+{{ with where $archivedContent "Date.Year" "<=" 1 }}
+<section id="archived-notes" class="archive-list">
+  <h2>Archived Notes</h2>
+  {{ range sort . "Weight" }}
+  <article class="post-entry">
+    <header class="entry-header"><h3>{{ .Title }}</h3></header>
+    <div class="entry-content">{{ .Description | plainify }}</div>
+    <a class="entry-link" aria-label="note link to {{ .Title }}" href="{{ .Permalink }}"></a>
+  </article>
+  {{ end }}
+</section>
+{{ end }}
+
 <!-- Add quote at the bottom of archived section only -->
 <div class="subtle-quote">
   <p>"Don't let something you are good at become who you are."</p>
 </div>
-{{ end }} 
+{{ end }}

@@ -22,15 +22,8 @@
 {{- $postsPages := where .Pages ".Params.archived" "!=" true }}
 {{- $postsPages = where $postsPages "Date.Year" ">" 1 }}
 {{- if $postsPages }}
-<!-- Group posts by year and month -->
 <div class="archive-list">
-  {{ range $postsPages.GroupByDate "2006" }}
-  <div class="year-group">
-    <h2 class="year-header">{{ .Key }}</h2>
-    {{ range .Pages.GroupByDate "January" }}
-    <div class="month-group">
-      <h3 class="month-header">{{ .Key }}</h3>
-      {{ range .Pages }}
+  {{ range $postsPages }}
       <article class="post-entry">
         <header class="entry-header">
           <h4 class="entry-hint-parent">{{ .Title }}</h4>
@@ -45,21 +38,13 @@
         </footer>
         <a class="entry-link" aria-label="post link to {{ .Title }}" href="{{ .Permalink }}"></a>
       </article>
-      {{ end }}
-    </div>
-    {{ end }}
-  </div>
   {{ end }}
 </div>
 {{- else }}
 <div class="archive-empty">
-  <p>No posts yet. When you publish posts, they will appear here.</p>
+  <p>Earlier essays and learning notes have moved to the <a href="{{ "archived/" | relLangURL }}">archive</a>.</p>
 </div>
 {{- end }}
 
-<!-- Add quote at the bottom -->
-<div class="subtle-quote">
-  <p><em>"Resilience, Intense Curiosity, and Deep Customer Empathy"</em></p>
-</div>
 
 {{ end }} 

@@ -121,25 +121,10 @@
         </div>
         {{- $currentPage := . }}
         <ul id="menu">
-            <!-- Manually adding all main menu items to ensure they're always visible -->
             <li>
                 <a href="/posts/" title="Posts">
                     <span {{- if eq $currentPage.Section "posts" }} class="active" {{- end }}>
                         Posts
-                    </span>
-                </a>
-            </li>
-            <li>
-                <a href="/notes/" title="Notes">
-                    <span {{- if eq $currentPage.Section "investing" }} class="active" {{- end }}>
-                        Notes
-                    </span>
-                </a>
-            </li>
-            <li>
-                <a href="/reading/" title="Reading">
-                    <span {{- if eq $currentPage.Section "reading" }} class="active" {{- end }}>
-                        Reading
                     </span>
                 </a>
             </li>

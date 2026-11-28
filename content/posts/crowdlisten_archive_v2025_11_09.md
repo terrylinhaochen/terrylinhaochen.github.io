@@ -15,6 +15,7 @@ changelog:
     changes: "Updated Title"
 archived: true
 thesis_featured: false
+draft: true
 ---
 > **Archived snapshot (pulled from commit `a6ddeef`, 2025-11-09).**
 > Historical version preserved from the earlier `crowdlistening.md` lineage.

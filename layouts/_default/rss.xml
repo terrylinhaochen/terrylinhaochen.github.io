@@ -6,6 +6,9 @@
 {{- else -}}
 {{- $pages = $pctx.Pages -}}
 {{- end -}}
+{{- if or .IsHome (eq .Section "posts") -}}
+{{- $pages = where (where $pages "Section" "!=" "archived") "Params.archived" "!=" true -}}
+{{- end -}}
 {{- $limit := .Site.Config.Services.RSS.Limit -}}
 {{- if ge $limit 1 -}}
 {{- $pages = $pages | first $limit -}}

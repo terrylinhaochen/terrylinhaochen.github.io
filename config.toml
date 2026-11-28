@@ -38,7 +38,7 @@ enableRobotsTXT = true
   filename = "sitemap.xml"
 
 [params]
-  description = "Hi, this is Terry. I'm documenting my product ideas and learning notes in this blog. I'm interested in creating new user experiences through generative ai, focusing on synthesized content generation and actionable insight extraction."
+  description = "Hi, this is Terry. I'm documenting my product ideas and learning notes in this blog. I'm interested in creating new user experiences through generative AI, most recently working on post-training and continual learning."
   author = "Terry Chen"
   env = "production"
   
@@ -68,7 +68,7 @@ enableRobotsTXT = true
   # Home page info
   [params.homeInfoParams]
     Title = "👋 Welcome to Terry's Blog"
-    Content = "Hi, this is Terry. I work as an SEO Product Engineer focused on AI Multipliers to enhance content generation and insight extraction. I'm documenting my product ideas and learning notes in this blog. You can reach me at terry@crowdlisten.com"
+    Content = "Hi, this is Terry. I'm documenting my product ideas and learning notes in this blog. I'm interested in creating new user experiences through generative AI, most recently working on post-training and continual learning."
   
   # Enable searching
   [params.fuseOpts]
@@ -119,21 +119,15 @@ enableRobotsTXT = true
     url = "/posts/"
     weight = 10
   [[menu.main]]
-    identifier = "investing"
-    name = "Notes"
-    url = "/notes/"
-    weight = 25
-  # Archived section removed from main navigation
-  [[menu.main]]
-    identifier = "reading"
-    name = "Reading"
-    url = "/reading/"
-    weight = 28
-  [[menu.main]]
     identifier = "search"
-    name = "Search"
+    name = "Explore"
     url = "/search/"
     weight = 30
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 40
 
 [permalinks]
   investing = "/notes/:filename/"

@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- $category := .Params.thesis_category -}}
-{{- $posts := where (where (where .Site.RegularPages "Section" "posts") ".Params.tags" "intersect" (slice "Investing")) ".Params.categories" "intersect" (slice $category) -}}
+{{- $posts := where (where .Site.RegularPages ".Params.tags" "intersect" (slice "Investing")) ".Params.categories" "intersect" (slice $category) -}}
 {{- $posts = sort $posts "Date" "asc" -}}
 {{- $activePosts := where $posts ".Params.archived" "!=" true -}}
 {{- $archivedPosts := where $posts ".Params.archived" true -}}
@@ -8,9 +8,9 @@
 <div class="thesis-page">
   <!-- Left Side Nav -->
   <nav class="thesis-nav" id="thesisNav">
-    <a href="/notes/" class="thesis-nav-back">
+    <a href="{{ if .Params.archived }}/archived/#archived-notes{{ else }}/notes/{{ end }}" class="thesis-nav-back">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
-      All Notes
+      {{ if .Params.archived }}Archived Notes{{ else }}All Notes{{ end }}
     </a>
     <div class="thesis-nav-title">
       <h2>{{ .Title }}</h2>
@@ -22,7 +22,7 @@
     </div>
     {{ end }}
     <div class="thesis-nav-sections">
-      <div class="thesis-nav-group-label">Active</div>
+      {{ if $activePosts }}<div class="thesis-nav-group-label">Active</div>{{ end }}
       {{ range $index, $post := $activePosts }}
       <a href="#section-{{ $index }}" class="thesis-nav-link{{ if eq $index 0 }} active{{ end }}" data-index="{{ $index }}">
         <span class="nav-number">{{ add $index 1 }}</span>
@@ -50,6 +50,10 @@
 
   <!-- Main Content -->
   <div class="thesis-content-area">
+    {{ if .Params.archived }}
+    <p class="thesis-section-desc">Archived topic notes, preserved for reference.</p>
+    {{ if not $posts }}<p>{{ .Description }}</p>{{ end }}
+    {{ end }}
     {{ range $index, $post := $activePosts }}
     <section class="thesis-section" id="section-{{ $index }}">
       <header class="thesis-section-header">

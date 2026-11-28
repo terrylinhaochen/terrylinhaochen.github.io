@@ -8,6 +8,7 @@ tags: ["Crowdlisten", "Product", "Archive"]
 keywords: ["CrowdListen origin", "original research", "content aggregation", "social data", "MCP"]
 archived: true
 thesis_featured: false
+draft: true
 ---
 > **Archived snapshot (v2025-08-29).**
 > Early CrowdListen thesis draft preserved for lineage.

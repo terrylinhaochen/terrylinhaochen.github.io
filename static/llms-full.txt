@@ -1,32 +1,26 @@
 # chenterry.com — LLM Full Index
 
-Canonical: https://chenterry.com/llms-full.txt
-Site: https://chenterry.com/
+The authoritative long index for agents. Current essays and archived historical writing are labeled separately; their original canonical URLs remain valid. Personal accounts are the author’s observations, and examples and design arguments are not proof of universal outcomes.
 
-This file is the expanded index for agents. It lists high-signal essays by theme with one-line descriptions and canonical URLs.
+## Current posts
+- Essence of Creativity: Future of Creative Work — Observations from building AI content tools about audience feedback, creative research, and original work. https://chenterry.com/posts/essense_of_creativity/
 
-## Key Thesis Posts
-- PM for Agents: Turning Audience Insight Into Agent-Ready Specs — Core thesis: preserve user intent from social signal to executable tasks for coding agents. https://chenterry.com/posts/crowdlisten/
-- Fine-Grained Social Listening for Understanding Crowd Conversations — Defines weighted conversation modeling and interpretive depth as durable product advantage. https://chenterry.com/posts/crowdlisten_human_signal/
-- Building Has Become Easier — How Do We Fix Distribution? — Argues distribution intelligence is now the bottleneck for vibe-coded products. https://chenterry.com/posts/crowdlisten_distribution_intelligence/
-- The Real-Time Feedback Layer — Reframes CrowdListen as an always-on feedback loop connecting audience reaction to product iteration. https://chenterry.com/posts/crowdlisten_feedback_layer/
-- The Agent Economy Starts with Tasks. It Scales Through Attention. — Explains shift from human attention markets to agent-mediated discovery and AEO. https://chenterry.com/posts/crowdlisten_agentic_discovery/
+## Key thesis posts (archived)
+- When to Own Your Harness — Compare dedicated interfaces with general agent harnesses by measuring the complete job, including handoffs and cleanup. https://chenterry.com/posts/when-to-own-your-harness/
+- Why Context is Everything in AI Content Generation — TikTok observations motivate gathering audience and brand context through the interface. https://chenterry.com/posts/personalized_content/
 
-## CrowdListen Posts
-- Why People Care What Others Think — Foundational argument for crowd context as a decision substrate, not just social proof. https://chenterry.com/posts/crowd_thesis/
-- The AI Stack for a One-Person Company — Practical stack note on combining CrowdListen, coding agents, OpenClaw, and content systems. https://chenterry.com/posts/one-person-billion/
-- From Raw Social Data to Real Research — Product framing on converting fragmented public discussion into PM-ready insight. https://chenterry.com/posts/crowdlisten/
+## CrowdListen posts (archived)
+- Social Listening for Product Insight — A reported community-research sample connects billing and analyst-workflow concerns to hypotheses, product bets, and validation. https://chenterry.com/posts/need_validation/
+- When to Use MCPs vs Skills for Agents — Separate access to external systems from reusable workflow instructions, with a CrowdListen example. https://chenterry.com/posts/skills_vs_mcps_for_agents/
 
-## Foundational Posts
-- When to Own Your Harness — A framework for deciding when an agent workflow deserves a managed interface and when it should remain inside a flexible harness like Claude Code or Codex. https://chenterry.com/posts/when-to-own-your-harness/
-- Why Don't People Read Books Anymore? — Argues that short-form media changed the information contract by moving proof of value earlier, while books remain strongest for durable mental models. https://chenterry.com/posts/why-dont-people-read-books-anymore/
-- When Knowledge Becomes Fluid: How AI Transforms Learning — On adaptive knowledge interfaces, synthesis, and tradeoffs between frictionless and durable learning. https://chenterry.com/posts/fluid-knowledge-ai-transforms-learning/
-- Generation Is Easy. Distribution Is Hard. — Early thesis on why deployment and attention capture dominate post-generation value. https://chenterry.com/posts/generation_distribution/
-- Intent-Driven Discovery in the AI Era — Positioning argument for moving from query matching to intent-level discovery systems. https://chenterry.com/posts/intent_driven_discovery/
-- The Essence of Creativity in the Age of AI — Frames creativity as judgment and recombination under abundance, not raw output volume. https://chenterry.com/posts/essense_of_creativity/
-- Building Agent Prototypes in Ambiguity — Practical lens for shipping agent workflows under uncertainty without overfitting process too early. https://chenterry.com/posts/agent_prototyping/
+## Foundational posts (archived)
+- Deciding the Right Question Is More Important Than the Answer — Learning interfaces should surface the next question made possible by the previous answer. https://chenterry.com/posts/learning_interface/
+- Be Where the Change Is Happening — A dated Northwestern talk about choosing environments and revising plans through firsthand experience. https://chenterry.com/posts/senior_talk/
+- The First Stage: A Reflection — A 2024 account of Cogno, TikTok, staying in school, and becoming more involved in implementation. https://chenterry.com/posts/2024-year-review-startup-lessons/
 
 ## Navigation
-- Posts index: https://chenterry.com/posts/
-- About: https://chenterry.com/about/
-- Product: https://chenterry.com/product/
+- Archive — The complete archive of earlier essays, projects, and learning notes. https://chenterry.com/archived/
+- About — Background and contact information. https://chenterry.com/about/
+- Reading — Books, editorial guides, and personal notes. https://chenterry.com/reading/
+
+- Archived Notes — Five historical topic collections and their associated essays. https://chenterry.com/archived/#archived-notes

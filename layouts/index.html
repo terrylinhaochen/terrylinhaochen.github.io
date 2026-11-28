@@ -9,7 +9,7 @@
         <!-- About Me Section -->
         <h2>About Me</h2>
         <div class="about-section">
-            <p>CS & HCI @ Northwestern. Prev product @ Microsoft and TikTok. Experienced in product management and agent implementation. Right now I'm thinking about crowd intelligence, agentic workflows, and traveling the world. In my free time, I like to read. Always happy to chat ;)</p>
+            <p>Currently working on post-training products at Fireworks, previously CS & HCI @ Northwestern. Experienced in product management and agent implementation. Interested in topics including crowd intelligence, continual learning, and regulation. In my free time, I like to explore the many trails of SF and read. Always happy to chat ;)</p>
             
             {{ partial "journey-map.html" (dict "startRegion" "sanfrancisco" "mapId" "home-journey-map") }}
         </div>
@@ -49,10 +49,11 @@
         </div>
 
         <!-- Recent Posts Section -->
+        {{- $recentPosts := where (where site.RegularPages "Type" "posts") "Params.archived" "!=" true }}
+        {{- if $recentPosts }}
         <div class="recent-posts">
             <h2>Recent Posts</h2>
             <div class="posts-grid">
-                {{- $recentPosts := where site.RegularPages "Type" "posts" }}
                 {{- range first 3 $recentPosts }}
                 <article class="post-entry">
                     <header class="entry-header">
@@ -77,6 +78,11 @@
         <div class="find-more-posts">
             <p>To view all posts, please visit the <a href="/posts/">Posts</a> section.</p>
         </div>
+        {{- else }}
+        <div class="find-more-posts">
+            <p>Earlier essays and learning notes are available in the <a href="/archived/">archive</a>.</p>
+        </div>
+        {{- end }}
     {{- end }}
 
 
